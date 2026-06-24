@@ -1,0 +1,8 @@
+node_modules/
+data/
+npm-debug.log*
+.DS_Store
+.env
+
+# Local tooling / third-party skills — not part of the project
+.claude/

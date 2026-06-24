@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; }
+  body {
+    font-family: "Nunito", sans-serif; color: #3A2F26; overflow: hidden;
+    background: #F6F0E7;
+    background-image:
+      radial-gradient(900px 520px at 88% -12%, #FBE7D6, transparent 62%),
+      radial-gradient(700px 460px at -8% 110%, #EAF1EC, transparent 60%);
+  }
+  .wrap { width: 1200px; height: 630px; display: flex; padding: 62px 64px; gap: 44px; }
+  .left { flex: 1.18; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 13px; }
+  .mark { width: 44px; height: 44px; border-radius: 13px; background: #46806F; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 18px -8px rgba(70,128,111,.6); }
+  .brand-name { font-family: "Fraunces", serif; font-weight: 600; font-size: 25px; }
+  .eyebrow { font-weight: 800; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: #46806F; margin-top: 46px; }
+  h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 53px; line-height: 1.08; letter-spacing: -.01em; margin-top: 16px; max-width: 620px; }
+  h1 .accent { color: #46806F; }
+  .sub { font-size: 20px; line-height: 1.5; color: #6E6155; margin-top: 20px; max-width: 540px; }
+  .stats { display: flex; gap: 14px; margin-top: auto; }
+  .stat { background: #FFFDF9; border: 1px solid #E8DECE; border-radius: 16px; padding: 16px 18px; box-shadow: 0 14px 30px -24px rgba(58,47,38,.5); }
+  .stat .n { font-family: "Fraunces", serif; font-weight: 600; font-size: 30px; color: #35614F; line-height: 1; }
+  .stat .l { font-size: 13px; color: #978777; font-weight: 600; margin-top: 7px; max-width: 130px; }
+
+  .right { flex: .82; display: flex; align-items: center; justify-content: center; }
+  .phone { width: 320px; background: #FFFDF9; border: 1px solid #E8DECE; border-radius: 30px; padding: 16px; box-shadow: 0 40px 70px -36px rgba(58,47,38,.7); }
+  .now { background: linear-gradient(160deg, #EAF2EE 0%, #FBF3EA 100%); border: 1px solid #D8E5DF; border-radius: 20px; padding: 26px 20px; text-align: center; }
+  .now .e { font-weight: 800; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #35614F; }
+  .now .tok { font-family: "Fraunces", serif; font-weight: 600; font-size: 92px; line-height: 1; color: #35614F; margin: 6px 0 2px; }
+  .now .nm { font-size: 15px; color: #6E6155; font-weight: 600; }
+  .status { background: #46806F; color: #fff; border-radius: 14px; padding: 14px 16px; text-align: center; font-size: 15px; font-weight: 600; margin-top: 13px; line-height: 1.4; }
+  .status b { font-family: "Fraunces", serif; font-weight: 600; }
+  .rows { margin-top: 13px; display: flex; flex-direction: column; gap: 8px; }
+  .row { display: flex; justify-content: space-between; align-items: center; background: #FBF5EC; border: 1px solid #E8DECE; border-radius: 12px; padding: 11px 14px; font-weight: 600; font-size: 14px; }
+  .row .t { font-family: "Fraunces", serif; color: #35614F; }
+  .row .eta { color: #978777; font-size: 12px; }
+  .row.up { background: #E5EFE9; border-color: #CFE2DA; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="left">
+      <div class="brand">
+        <span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">Sunrise Clinic</span>
+      </div>
+
+      <div class="eyebrow">Live clinic queue</div>
+      <h1>The waiting room, now on every <span class="accent">patient's phone</span>.</h1>
+      <p class="sub">A real-time token queue for neighbourhood clinics. Staff check a patient in seconds; everyone sees their turn and wait time update live — no refresh, no paper, no guessing.</p>
+
+      <div class="stats">
+        <div class="stat"><div class="n">10s&nbsp;&rarr;&nbsp;3s</div><div class="l">To check in a patient</div></div>
+        <div class="stat"><div class="n">&lt; 1s</div><div class="l">Both screens sync live</div></div>
+        <div class="stat"><div class="n">Real&nbsp;data</div><div class="l">Wait time from actual visits</div></div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="phone">
+        <div class="now">
+          <div class="e">Now with the doctor</div>
+          <div class="tok">7</div>
+          <div class="nm">No. 7 &middot; Asha</div>
+        </div>
+        <div class="status">You're No. 9 &mdash; <b>2</b> ahead of you.<br/>About <b>14 minutes</b> to go.</div>
+        <div class="rows">
+          <div class="row up"><span class="t">No. 8</span><span class="eta">up next</span></div>
+          <div class="row"><span class="t">No. 9</span><span class="eta">about 14 min</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

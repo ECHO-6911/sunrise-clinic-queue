@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Front Desk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+      Front Desk
+    </span>
+    <span class="topbar-right">
+      <span class="conn online">live</span>
+      <button class="btn ghost small">Log out</button>
+    </span>
+  </header>
+
+  <main class="grid">
+    <section class="panel">
+      <h2>Add a patient</h2>
+      <form id="addForm">
+        <input type="text" placeholder="Patient name, then press Enter" />
+        <button class="btn primary" type="button">Add patient</button>
+      </form>
+      <p class="hint">Added Priya as No. 11.</p>
+
+      <hr />
+
+      <h2>Now with the doctor</h2>
+      <div class="serving-box"><span class="eyebrow">No.</span><span class="token-big">7</span><span class="serving-name">Asha</span></div>
+      <div class="action-row">
+        <button class="btn big primary">Call next patient</button>
+        <button class="btn warm">Mark no-show</button>
+      </div>
+
+      <hr />
+
+      <h2>Typical time per patient</h2>
+      <div class="action-row">
+        <input type="number" value="8" />
+        <span class="unit">minutes</span>
+        <button class="btn">Save</button>
+      </div>
+      <p class="hint">Live estimate: 7 min, from the last 6 real consultations.</p>
+
+      <hr />
+      <button class="btn ghost small">Clear the queue</button>
+    </section>
+
+    <section class="panel">
+      <div class="stat-row">
+        <div class="stat"><span>4</span><label>waiting</label></div>
+        <div class="stat"><span>7</span><label>avg min</label></div>
+        <div class="stat"><span>9</span><label>seen today</label></div>
+      </div>
+      <h2>Who's waiting</h2>
+      <ul class="queue-list">
+        <li class="up-next"><span class="tok">No. 8</span><span class="nm">Ravi</span><span class="eta">up next</span></li>
+        <li><span class="tok">No. 9</span><span class="nm">Meena</span><span class="eta">about 14 min</span></li>
+        <li><span class="tok">No. 10</span><span class="nm">Sunil</span><span class="eta">about 21 min</span></li>
+        <li><span class="tok">No. 11</span><span class="nm">Priya</span><span class="eta">about 28 min</span></li>
+      </ul>
+      <div class="skipped-wrap">
+        <h3>No-shows &mdash; tap to put back in line</h3>
+        <div class="chips">
+          <button class="chip">No. 3 &middot; Ramesh</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

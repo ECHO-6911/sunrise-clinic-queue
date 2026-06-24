@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waiting Room — Sunrise Clinic</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="patient">
+  <script src="guard.js"></script>
+  <header class="topbar">
+    <span class="brand">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+      Waiting Room
+    </span>
+    <span class="topbar-right">
+      <span id="conn" class="conn offline">connecting</span>
+      <button class="btn ghost small" onclick="logout()">Log out</button>
+    </span>
+  </header>
+
+  <main class="patient-main">
+    <!-- Calm, glanceable focal point -->
+    <section class="now-card">
+      <span class="eyebrow">Now with the doctor</span>
+      <div id="nowServing" class="now-token">&ndash;</div>
+      <div id="nowName" class="now-name"></div>
+    </section>
+
+    <!-- Personal reassurance -->
+    <section class="track-card">
+      <label for="myToken">Your token number</label>
+      <input id="myToken" type="number" min="1" placeholder="Enter the number on your slip" inputmode="numeric" />
+      <div id="myStatus" class="my-status">Enter your token number and we'll keep you posted.</div>
+    </section>
+
+    <section class="board">
+      <div class="stat-row">
+        <div class="stat"><span id="waitingCount">0</span><label>people waiting</label></div>
+        <div class="stat"><span id="avgStat">&ndash;</span><label>avg min each</label></div>
+      </div>
+      <h2>Coming up</h2>
+      <ul id="queueList" class="queue-list patient-list"></ul>
+      <p id="avgNote" class="hint center"></p>
+    </section>
+
+    <p class="reassure">Please take a seat and relax &mdash; we'll let you know when it's your turn.</p>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="patient.js"></script>
+</body>
+</html>

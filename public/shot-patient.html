@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waiting Room</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="patient">
+  <header class="topbar">
+    <span class="brand">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+      Waiting Room
+    </span>
+    <span class="topbar-right">
+      <span class="conn online">live</span>
+      <button class="btn ghost small">Log out</button>
+    </span>
+  </header>
+
+  <main class="patient-main">
+    <section class="now-card">
+      <span class="eyebrow">Now with the doctor</span>
+      <div class="now-token">7</div>
+      <div class="now-name">No. 7 &middot; Asha</div>
+    </section>
+
+    <section class="track-card">
+      <label for="myToken">Your token number</label>
+      <input id="myToken" type="number" value="9" />
+      <div class="my-status waiting">You're No. <b>9</b>. <b>2</b> people are ahead of you. About <b>14 minutes</b> to go.</div>
+    </section>
+
+    <section class="board">
+      <div class="stat-row">
+        <div class="stat"><span>4</span><label>people waiting</label></div>
+        <div class="stat"><span>7</span><label>avg min each</label></div>
+      </div>
+      <h2>Coming up</h2>
+      <ul class="queue-list patient-list">
+        <li class="up-next"><span class="tok">No. 8</span><span class="eta">up next</span></li>
+        <li class="mine"><span class="tok">No. 9</span><span class="eta">about 14 min</span></li>
+        <li><span class="tok">No. 10</span><span class="eta">about 21 min</span></li>
+        <li><span class="tok">No. 11</span><span class="eta">about 28 min</span></li>
+      </ul>
+      <p class="hint center">Based on the last 6 visits today, so it stays accurate.</p>
+    </section>
+
+    <p class="reassure">Please take a seat and relax &mdash; we'll let you know when it's your turn.</p>
+  </main>
+</body>
+</html>

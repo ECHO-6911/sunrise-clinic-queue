@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunrise Clinic — Sign in</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing">
+  <main class="card">
+    <div class="auth-head">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <h1>Sunrise Clinic</h1>
+      <p class="sub">Welcome. Let's get you to the right place.</p>
+    </div>
+
+    <div class="tabs">
+      <button id="tabLogin" class="tab active" type="button">Log in</button>
+      <button id="tabSignup" class="tab" type="button">Sign up</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form id="loginForm" class="auth-form" autocomplete="on">
+      <input id="loginEmail" type="email" placeholder="Email" required />
+      <input id="loginPassword" type="password" placeholder="Password" required />
+      <button class="btn primary" type="submit">Log in</button>
+    </form>
+
+    <!-- SIGNUP -->
+    <form id="signupForm" class="auth-form hidden" autocomplete="on">
+      <input id="signupName" type="text" placeholder="Your name" required />
+      <input id="signupEmail" type="email" placeholder="Email" required />
+      <input id="signupPassword" type="password" placeholder="Password (at least 4 characters)" required />
+
+      <p class="role-label">I'm here as a&hellip;</p>
+      <div class="role-toggle">
+        <label class="role-opt">
+          <input type="radio" name="role" value="patient" checked />
+          <span>Patient<small>See my place in line and wait time</small></span>
+        </label>
+        <label class="role-opt">
+          <input type="radio" name="role" value="staff" />
+          <span>Clinic staff<small>Run the front desk and queue</small></span>
+        </label>
+      </div>
+
+      <button class="btn primary" type="submit">Create account</button>
+    </form>
+
+    <p id="authError" class="auth-error"></p>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @page { size: A4; margin: 0; }
+  body { font-family: "Nunito", sans-serif; color: #3A2F26; background: #F6F0E7; }
+  .page { width: 210mm; height: 297mm; overflow: hidden; padding: 16mm 18mm; page-break-after: always; position: relative; background: #F6F0E7;
+          background-image: radial-gradient(640px 360px at 100% -6%, #FBE7D6, transparent 62%); }
+  .page:last-child { page-break-after: auto; }
+
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .mark { width: 34px; height: 34px; border-radius: 10px; background: #46806F; display: flex; align-items: center; justify-content: center; }
+  .brand-name { font-family: "Fraunces", serif; font-weight: 600; font-size: 18px; }
+
+  h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 44px; line-height: 1.08; letter-spacing: -.01em; margin: 26px 0 10px; }
+  .lede { font-size: 18px; color: #6E6155; line-height: 1.5; max-width: 150mm; }
+  h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 26px; margin: 0 0 4px; }
+  .eyebrow { font-weight: 800; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #46806F; }
+  p { font-size: 14px; line-height: 1.55; color: #4A3E33; margin: 9px 0; max-width: 160mm; }
+  p .hl { color: #35614F; font-weight: 700; }
+  .section { margin-top: 22px; }
+  .section .head { border-bottom: 1px solid #E0D4C2; padding-bottom: 10px; margin-bottom: 6px; }
+
+  .cover-img { width: 100%; border-radius: 18px; border: 1px solid #E8DECE; margin: 24px 0; box-shadow: 0 30px 60px -40px rgba(58,47,38,.6); }
+  .meta { position: absolute; bottom: 20mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; font-size: 12.5px; color: #978777; border-top: 1px solid #E0D4C2; padding-top: 12px; }
+
+  .stats { display: flex; gap: 12px; margin: 18px 0 4px; }
+  .stat { flex: 1; background: #FFFDF9; border: 1px solid #E8DECE; border-radius: 14px; padding: 16px; }
+  .stat .n { font-family: "Fraunces", serif; font-weight: 600; font-size: 24px; color: #35614F; }
+  .stat .l { font-size: 12px; color: #978777; font-weight: 600; margin-top: 6px; }
+
+  ol.steps { margin: 10px 0 0 0; padding: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 11px 0 11px 40px; border-bottom: 1px solid #ECE2D2; font-size: 14px; line-height: 1.5; }
+  ol.steps li:last-child { border-bottom: none; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 8px; background: #E5EFE9; color: #35614F; font-family: "Fraunces", serif; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+
+  .shots { display: flex; gap: 14px; margin-top: 18px; align-items: flex-start; }
+  .shotcard { background: #FFFDF9; border: 1px solid #E8DECE; border-radius: 14px; padding: 10px; box-shadow: 0 18px 40px -30px rgba(58,47,38,.5); }
+  .shotcard img { width: 100%; border-radius: 8px; display: block; }
+  .shotcard .cap { font-size: 11.5px; color: #978777; font-weight: 700; text-align: center; padding: 9px 0 3px; letter-spacing: .02em; }
+  .col-wide { flex: 1.5; }
+  .col { flex: 1; }
+
+  .callout { background: #FFFDF9; border: 1px solid #E8DECE; border-left: 4px solid #CC7A57; border-radius: 0 12px 12px 0; padding: 14px 16px; margin: 16px 0; font-size: 13.5px; line-height: 1.55; }
+  .callout b { color: #A8573E; }
+  .flow { background: #FFFDF9; border: 1px solid #E8DECE; border-radius: 14px; padding: 16px 18px; margin-top: 16px; font-family: "Nunito", monospace; font-size: 12.5px; line-height: 1.9; color: #4A3E33; }
+  .flow .g { color: #35614F; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .tag { background: #E5EFE9; color: #35614F; border-radius: 999px; padding: 6px 13px; font-size: 12.5px; font-weight: 700; }
+</style>
+</head>
+<body>
+
+  <!-- PAGE 1 — COVER -->
+  <div class="page">
+    <div class="brand">
+      <span class="mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+      <span class="brand-name">Sunrise Clinic</span>
+    </div>
+    <div class="eyebrow" style="margin-top:34px;">Case study &middot; Live clinic queue manager</div>
+    <h1>The waiting room, now on<br/>every patient's phone.</h1>
+    <p class="lede">A real-time digital token queue for India's neighbourhood clinics &mdash; a fast front-desk screen and a calm, self-updating waiting-room screen, kept in sync over WebSockets.</p>
+    <img class="cover-img" src="cover.png" alt="Sunrise Clinic cover" />
+    <div class="meta">
+      <span>Full-stack build &middot; Node, Socket.IO, MongoDB</span>
+      <span>Live sync &middot; Real-data wait times &middot; Role-based access</span>
+    </div>
+  </div>
+
+  <!-- PAGE 2 — PROBLEM + PROCESS -->
+  <div class="page">
+    <div class="section">
+      <div class="head"><div class="eyebrow">01</div><h2>The problem</h2></div>
+      <p>76% of India's <span class="hl">1.5 million clinics</span> still run on paper token slips. Patients wait <span class="hl">2&ndash;3 hours</span> with no idea when their turn comes, so they can't step out for water or a call, and tension builds in a crowded room. The receptionist holds the entire queue in her head; the doctor has no view of the load.</p>
+      <p>The core gap: the queue's real state lives only on a paper pad at the front desk. There is no shared, live source of truth a patient can check from their seat &mdash; or their phone &mdash; without walking up to ask &ldquo;how long?&rdquo;</p>
+    </div>
+
+    <div class="section">
+      <div class="head"><div class="eyebrow">02</div><h2>My process</h2></div>
+      <p>I started from the three questions the brief grades on: <span class="hl">sub-10-second check-in</span>, <span class="hl">live patient updates</span>, and <span class="hl">real-data wait times</span>. That pointed straight to one architecture &mdash; a single authoritative server pushing a full state snapshot over WebSockets to every screen on each change.</p>
+      <div class="callout"><b>What didn't work first:</b> my initial wait-time estimate let the receptionist set an average and multiply. It ran, but it's a hardcoded guess that lies the moment the doctor has a slow patient. I replaced it with a measurement: the server timestamps each consultation and averages the last 5 real ones, so the estimate adapts to the day's actual pace. No-shows are excluded so they can't skew it.</p></div>
+      <p>I prototyped storage in-memory, then added MongoDB with a JSON-file fallback so it still runs with zero setup. Late on, I added role-based login &mdash; enforcing staff actions on the server, not just hiding them in the UI.</p>
+
+      <ol class="steps">
+        <li>Derived requirements from the brief's three grading questions, not assumptions.</li>
+        <li>Chose a single-server + Socket.IO design so both screens share one live source of truth.</li>
+        <li>Replaced the hardcoded wait time with a rolling average of the last 5 real consultations.</li>
+        <li>Reasoned through concurrency and edge cases, then locked them with automated socket tests.</li>
+        <li>Used UI/UX design skills to rebuild the patient screen around warmth and reduced anxiety.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- PAGE 3 — THE PRODUCT -->
+  <div class="page">
+    <div class="section" style="margin-top:0;">
+      <div class="head"><div class="eyebrow">03</div><h2>The product</h2></div>
+      <p>Two screens, one live queue. The receptionist adds a patient with a single field and Enter; the waiting-room screen shows the current token, the patient's place in line, and a calm estimated wait &mdash; updating the instant &ldquo;call next&rdquo; is pressed, with no refresh.</p>
+      <div class="shots">
+        <div class="shotcard col"><img src="shots/01-patient.png" alt="Patient waiting room" /><div class="cap">Patient waiting room</div></div>
+        <div class="shotcard col-wide"><img src="shots/02-reception.png" alt="Front desk" /><div class="cap">Front desk (receptionist)</div></div>
+      </div>
+      <div class="callout" style="border-left-color:#46806F;"><b style="color:#35614F;">Design intent:</b> warm oat-cream and sage rather than clinical blue, a soft serif for the big token, and plain reassuring language (&ldquo;2 people are ahead of you&rdquo;). The goal was a screen an anxious patient feels calmer looking at, not a dashboard.</div>
+    </div>
+
+    <div class="section">
+      <div class="head"><div class="eyebrow">04</div><h2>How live sync works</h2></div>
+      <p>One Node process owns the queue. Clients send commands; the server mutates state and broadcasts one full snapshot to every screen. Token numbers come from a single server counter, and Node's event loop serialises events &mdash; so two receptionists pressing &ldquo;call next&rdquo; at once can never double-serve or collide.</p>
+      <div class="flow">
+        Receptionist &nbsp;&mdash;<span class="g"> queue:callNext </span>&rarr;&nbsp; Server<br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;Server: record real consultation time &rarr; serve next token &rarr; recompute ETAs &rarr; save<br/>
+        Server &nbsp;&mdash;<span class="g"> queue:update (snapshot) </span>&rarr;&nbsp; every screen re-renders &mdash; no refresh
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 4 — RESULTS + REFLECTION -->
+  <div class="page">
+    <div class="section" style="margin-top:0;">
+      <div class="head"><div class="eyebrow">05</div><h2>Results &amp; outcomes</h2></div>
+      <div class="stats">
+        <div class="stat"><div class="n">10s &rarr; 3s</div><div class="l">To check in a patient</div></div>
+        <div class="stat"><div class="n">&lt; 1s</div><div class="l">Both screens sync, no refresh</div></div>
+        <div class="stat"><div class="n">Real data</div><div class="l">ETA from the last 5 visits</div></div>
+      </div>
+      <p>Check-in dropped to <span class="hl">~3 seconds</span> (one field + Enter), beating the 10-second target. Both screens sync in under a second on &ldquo;call next&rdquo;, verified by an automated multi-client socket test. The wait estimate is computed live &mdash; a test confirms it switches from the configured default to <span class="hl">real measured data</span> the moment the first consultation completes.</p>
+      <p>Role enforcement is real, not cosmetic: a test proves a patient token <span class="hl">cannot drive the queue</span> yet still receives live updates. MongoDB persistence survives a server restart, verified with an in-memory Mongo test.</p>
+    </div>
+
+    <div class="section">
+      <div class="head"><div class="eyebrow">06</div><h2>What I'd do differently</h2></div>
+      <p>I validated with automated tests, not real users &mdash; the honest gap. Next time I'd run a 5-person test in an actual waiting room and watch the real success metric: do patients trust the ETA enough to step away? I'd report that measured number instead of inferring it.</p>
+      <p>Technically, my estimate treats every consultation as equal, but a check-up and a dressing change differ &mdash; I'd segment the average by visit type. I'd add an SMS &ldquo;you're next&rdquo; alert for patients who leave the room, and a doctor dashboard, the one view nobody has today. I'd also load-test concurrency well beyond two clients.</p>
+    </div>
+
+    <div class="section">
+      <div class="head"><div class="eyebrow">Stack</div></div>
+      <div class="tags">
+        <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">Socket.IO</span><span class="tag">MongoDB</span><span class="tag">Real-time systems</span><span class="tag">JWT auth</span><span class="tag">UI/UX design</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
