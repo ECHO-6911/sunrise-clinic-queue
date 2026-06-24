@@ -12,6 +12,9 @@
   },
   "keywords": ["clinic", "queue", "token", "socket.io", "express", "healthcare"],
   "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "dotenv": "^16.4.5",

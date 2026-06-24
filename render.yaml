@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: sunrise-clinic-queue
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # A login-token signing secret is generated automatically on first deploy.
+      - key: JWT_SECRET
+        generateValue: true
+      # Optional: set MONGODB_URI in the Render dashboard to use MongoDB Atlas.
+      # If left unset, the app runs on its built-in JSON file store (zero setup).
+      - key: MONGODB_URI
+        sync: false

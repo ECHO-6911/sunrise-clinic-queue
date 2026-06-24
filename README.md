@@ -7,6 +7,12 @@ A live digital token-queue for a neighbourhood clinic. One screen for the
 Built to replace the paper token slips and shouting that 76% of India's 1.5M
 clinics still run on.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ECHO-6911/sunrise-clinic-queue)
+
+> One-click deploy uses [`render.yaml`](render.yaml): a free web service with WebSocket
+> support. It runs out of the box on the built-in file store; set `MONGODB_URI` in the
+> Render dashboard to switch to MongoDB Atlas.
+
 ---
 
 ## The three questions, answered
